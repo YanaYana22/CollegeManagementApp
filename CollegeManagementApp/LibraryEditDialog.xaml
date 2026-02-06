@@ -1,0 +1,58 @@
+﻿<Window x:Class="CollegeManagementApp.LibraryEditDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Библиотечный материал" Height="350" Width="450"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Label Grid.Row="0" Grid.Column="0" Content="Название:" Margin="0,0,10,5"/>
+        <TextBox x:Name="TitleTextBox" Grid.Row="0" Grid.Column="1" Margin="0,0,0,5"/>
+
+        <Label Grid.Row="1" Grid.Column="0" Content="Автор:" Margin="0,0,10,5"/>
+        <TextBox x:Name="AuthorTextBox" Grid.Row="1" Grid.Column="1" Margin="0,0,0,5"/>
+
+        <Label Grid.Row="2" Grid.Column="0" Content="ISBN:" Margin="0,0,10,5"/>
+        <TextBox x:Name="ISBNTextBox" Grid.Row="2" Grid.Column="1" Margin="0,0,0,5"/>
+
+        <Label Grid.Row="3" Grid.Column="0" Content="Тип:" Margin="0,0,10,5"/>
+        <ComboBox x:Name="TypeComboBox" Grid.Row="3" Grid.Column="1" 
+                  SelectedIndex="0"
+                  Margin="0,0,0,5">
+            <ComboBoxItem>Книга</ComboBoxItem>
+            <ComboBoxItem>Учебник</ComboBoxItem>
+            <ComboBoxItem>Пособие</ComboBoxItem>
+            <ComboBoxItem>Журнал</ComboBoxItem>
+        </ComboBox>
+
+        <Label Grid.Row="4" Grid.Column="0" Content="Всего экземпляров:" Margin="0,0,10,5"/>
+        <TextBox x:Name="TotalCopiesTextBox" Grid.Row="4" Grid.Column="1" Text="1" Margin="0,0,0,5"/>
+
+        <Label Grid.Row="5" Grid.Column="0" Content="Доступно экземпляров:" Margin="0,0,10,5"/>
+        <TextBox x:Name="AvailableCopiesTextBox" Grid.Row="5" Grid.Column="1" Text="1" Margin="0,0,0,5"/>
+
+        <StackPanel Grid.Row="7" Grid.Column="0" Grid.ColumnSpan="2" 
+                    Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Сохранить" Width="80" Margin="0,0,10,0" 
+                    Click="SaveButton_Click" IsDefault="True"/>
+            <Button Content="Отмена" Width="80" 
+                    Click="CancelButton_Click" IsCancel="True"/>
+        </StackPanel>
+    </Grid>
+</Window>

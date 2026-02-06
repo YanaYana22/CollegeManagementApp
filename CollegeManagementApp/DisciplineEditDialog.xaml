@@ -1,0 +1,43 @@
+﻿<Window x:Class="CollegeManagementApp.DisciplineEditDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Дисциплина" Height="250" Width="350"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Label Grid.Row="0" Grid.Column="0" Content="Код:" Margin="0,0,10,10"/>
+        <TextBox Grid.Row="0" Grid.Column="1" Text="{Binding DisciplineCode}" Margin="0,0,0,10"/>
+
+        <Label Grid.Row="1" Grid.Column="0" Content="Название:" Margin="0,0,10,10"/>
+        <TextBox Grid.Row="1" Grid.Column="1" Text="{Binding DisciplineName}" Margin="0,0,0,10"/>
+
+        <Label Grid.Row="2" Grid.Column="0" Content="Часы:" Margin="0,0,10,10"/>
+        <TextBox Grid.Row="2" Grid.Column="1" Text="{Binding Hours}" Margin="0,0,0,10"/>
+
+        <Label Grid.Row="3" Grid.Column="0" Content="Семестры:" Margin="0,0,10,10"/>
+        <TextBox Grid.Row="3" Grid.Column="1" Text="{Binding SemesterCount}" Margin="0,0,0,20"/>
+
+        <StackPanel Grid.Row="5" Grid.Column="0" Grid.ColumnSpan="2" 
+                    Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Сохранить" Width="80" Margin="0,0,10,0" 
+                    Click="SaveButton_Click" IsDefault="True"/>
+            <Button Content="Отмена" Width="80" 
+                    Click="CancelButton_Click" IsCancel="True"/>
+        </StackPanel>
+    </Grid>
+</Window>

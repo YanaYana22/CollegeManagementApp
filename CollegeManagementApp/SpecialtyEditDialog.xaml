@@ -1,0 +1,26 @@
+﻿<Window x:Class="CollegeManagementApp.SpecialtyEditDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Специальность" Height="250" Width="300">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBox Grid.Row="0" Margin="0,0,0,10" Text="Код" />
+        <TextBox Grid.Row="1" Margin="0,0,0,10" Text="Название" />
+        <TextBox Grid.Row="2" Margin="0,0,0,10" Text="Квалификация" />
+        <TextBox Grid.Row="3" Margin="0,0,0,20" Text="Срок обучения" />
+
+        <StackPanel Grid.Row="5" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Сохранить" Width="80" Margin="0,0,10,0" IsDefault="True"/>
+            <Button Content="Отмена" Width="80" IsCancel="True"/>
+        </StackPanel>
+    </Grid>
+</Window>
